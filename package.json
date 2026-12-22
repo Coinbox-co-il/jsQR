@@ -1,6 +1,6 @@
 {
   "name": "@coinbox-co-il/jsqr",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "type": "module",
   "description": "Fork of jsqr (github.com/cozmo/jsQR) that builds a es-6 target and adds color correction and performance improvements.",
   "repository": "https://github.com/Coinbox-co-il/jsQR",
@@ -29,11 +29,11 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/upng-js": "2.1.5",
     "esbuild": "0.28.2",
     "jest": "30.5.2",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "upng-js": "2.1.0"
   },
   "scripts": {
